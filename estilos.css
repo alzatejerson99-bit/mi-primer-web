@@ -239,6 +239,87 @@ h3 {
     text-align: center;
 }
 
+/* ---------- EL PROBLEMA ---------- */
+.problema__datos {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 18px;
+}
+
+.dato {
+    border-left: 4px solid var(--color-verde);
+    background-color: var(--color-gris-claro);
+    border-radius: 0 var(--radio) var(--radio) 0;
+    padding: 22px 24px;
+}
+
+.dato__numero {
+    display: block;
+    font-size: 40px;
+    font-weight: 800;
+    color: var(--color-verde-oscuro);
+    line-height: 1;
+}
+
+.dato__texto {
+    margin: 10px 0 8px;
+}
+
+.dato__fuente {
+    color: var(--color-gris);
+    font-size: 13px;
+}
+
+/* ---------- CÓMO FUNCIONA ---------- */
+.pasos {
+    background-color: var(--color-negro);
+    color: var(--color-blanco);
+}
+
+.pasos__subtitulo {
+    color: #9ca3af;
+}
+
+.pasos__lista {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 18px;
+}
+
+.paso {
+    background-color: var(--color-gris-oscuro);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: var(--radio);
+    padding: 26px;
+}
+
+.paso__numero {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    margin-bottom: 14px;
+    border-radius: 50%;
+    background-color: var(--color-verde);
+    color: var(--color-negro);
+    font-weight: 800;
+}
+
+.paso__titulo {
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.paso__texto {
+    margin: 0;
+    color: #d1d5db;
+}
+
 /* ---------- FUNCIONES ---------- */
 .funciones__lista {
     list-style: none;
@@ -413,6 +494,11 @@ h3 {
 
     .funciones__lista {
         grid-template-columns: repeat(2, 1fr);
+    }
+
+    .problema__datos,
+    .pasos__lista {
+        grid-template-columns: repeat(3, 1fr);
     }
 
     .seccion__titulo {
