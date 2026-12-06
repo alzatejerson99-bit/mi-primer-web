@@ -4,110 +4,167 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Privelux Business</title>
-    <link rel="stylesheet" href="estilos.css">
+    <meta name="description" content="Privelux: la app que organiza los clientes de tu negocio a partir de tus chats de WhatsApp.">
+    <title>Privelux | Tus clientes de WhatsApp, en orden</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="estilos.css">
 </head>
 
 <body>
 
-    <header>
-    <nav class="menu">
-        <a href="#inicio">Inicio</a>
-        <a href="#servicios">Servicios</a>
+    <header class="header">
+        <div class="header__contenido">
+            <a href="#inicio" class="header__logo">
+                <i class="bi bi-bag-check-fill header__logo-icono"></i>
+                Privelux
+            </a>
 
-        <h1>Privelux Business</h1>
+            <!-- Menú para celular: el checkbox abre y cierra el menú solo con CSS -->
+            <input type="checkbox" id="menu-toggle" class="header__toggle">
+            <label for="menu-toggle" class="header__boton-menu" aria-label="Abrir menú">
+                <i class="bi bi-list"></i>
+            </label>
 
-        <a href="#nosotros">Nosotros</a>
-        <a href="#contacto">Contacto</a>
-    </nav>
-</header>
-    
+            <nav class="nav">
+                <ul class="nav__lista">
+                    <li class="nav__item"><a href="#inicio" class="nav__enlace">Inicio</a></li>
+                    <li class="nav__item"><a href="#funciones" class="nav__enlace">Funciones</a></li>
+                    <li class="nav__item"><a href="#nosotros" class="nav__enlace">Nosotros</a></li>
+                    <li class="nav__item"><a href="#contacto" class="nav__enlace">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
     <main>
 
-    <section id="inicio">
+        <!-- PORTADA -->
+        <section id="inicio" class="hero">
+            <div class="hero__contenido">
+                <div class="hero__texto">
+                    <p class="hero__etiqueta"><i class="bi bi-whatsapp"></i> Hecho para negocios que venden por WhatsApp</p>
+                    <h1 class="hero__titulo">Tus clientes de WhatsApp, por fin en orden</h1>
+                    <p class="hero__descripcion">
+                        Privelux lee tus conversaciones, arma la ficha de cada cliente y te recuerda
+                        quién está esperando un pedido o un pago. Tú sigues vendiendo por WhatsApp;
+                        la app lleva el orden por ti.
+                    </p>
+                    <div class="hero__botones">
+                        <a href="#contacto" class="boton boton--primario">Probar gratis</a>
+                        <a href="#funciones" class="boton boton--secundario">Ver funciones</a>
+                    </div>
+                </div>
 
-    <div class="inicio-texto">
-        <h2>Organiza tus clientes de forma sencilla</h2>
+                <figure class="hero__imagen">
+                    <img src="img/app-privelux.png" alt="Pantallas de la app Privelux: lista de clientes, ficha de un cliente y alertas">
+                </figure>
+            </div>
+        </section>
 
-        <p>
-            Privelux Business es una plataforma pensada para pequeños negocios
-            que necesitan organizar y administrar la información de sus clientes
-            de una manera fácil y rápida.
-        </p>
-    </div>
+        <!-- FUNCIONES -->
+        <section id="funciones" class="seccion funciones">
+            <h2 class="seccion__titulo">¿Qué puedes hacer con Privelux?</h2>
+            <p class="seccion__subtitulo">Todo lo que necesitas para no volver a perder un cliente entre cientos de chats.</p>
 
-    <img src="img/DashboardClientes.png" alt="Panel de administración de clientes">
-
-</section>
-        <section id="servicios">
-            <h2>¿Qué podrás hacer con Privelux Business?</h2>
-
-            <ul>
-                 <li><i class="bi bi-person-plus"></i> Registrar nuevos clientes</li>
-                 <li><i class="bi bi-search"></i> Consultar la información de tus clientes</li>
-                 <li><i class="bi bi-pencil-square"></i> Actualizar sus datos</li>
-                 <li><i class="bi bi-trash"></i> Eliminar clientes</li>
-                 <li><i class="bi bi-folder2-open"></i> Mantener organizada la información de tu negocio</li>
+            <ul class="funciones__lista">
+                <li class="tarjeta">
+                    <i class="bi bi-person-vcard tarjeta__icono"></i>
+                    <h3 class="tarjeta__titulo">Fichas de clientes</h3>
+                    <p class="tarjeta__texto">Datos, compras, lo que está esperando y lo que debe cada cliente, a simple vista.</p>
+                </li>
+                <li class="tarjeta">
+                    <i class="bi bi-magic tarjeta__icono"></i>
+                    <h3 class="tarjeta__titulo">Pedidos sugeridos</h3>
+                    <p class="tarjeta__texto">La app detecta una compra en el chat y te propone el pedido. Tú lo confirmas con un toque.</p>
+                </li>
+                <li class="tarjeta">
+                    <i class="bi bi-bell tarjeta__icono"></i>
+                    <h3 class="tarjeta__titulo">Alertas por cliente</h3>
+                    <p class="tarjeta__texto">«Juan está esperando su reloj desde hace 3 días». Avisos centrados en las personas.</p>
+                </li>
+                <li class="tarjeta">
+                    <i class="bi bi-whatsapp tarjeta__icono"></i>
+                    <h3 class="tarjeta__titulo">Directo al chat</h3>
+                    <p class="tarjeta__texto">Desde la ficha o la alerta abres la conversación correcta en WhatsApp.</p>
+                </li>
+                <li class="tarjeta">
+                    <i class="bi bi-tags tarjeta__icono"></i>
+                    <h3 class="tarjeta__titulo">Clientes clasificados</h3>
+                    <p class="tarjeta__texto">Etiquetas de frecuente, nuevo, confiable o pago pendiente, y prioridad alta, media o baja.</p>
+                </li>
+                <li class="tarjeta">
+                    <i class="bi bi-cash-coin tarjeta__icono"></i>
+                    <h3 class="tarjeta__titulo">Pagos y saldos</h3>
+                    <p class="tarjeta__texto">Registra abonos con el comprobante que te envían y sabe siempre quién te debe.</p>
+                </li>
             </ul>
         </section>
 
-
-        <section id="nosotros">
-            <h2>Sobre Privelux Business</h2>
-
-            <p>
-                Nuestro objetivo es ofrecer a pequeños negocios una herramienta
-                sencilla para llevar un mejor control de sus clientes.
-            </p>
-
-            <p>
-                Privelux Business busca facilitar tareas que muchas veces se realizan
-                manualmente, permitiendo tener la información organizada en un solo lugar.
-            </p>
+        <!-- NOSOTROS -->
+        <section id="nosotros" class="seccion nosotros">
+            <div class="nosotros__contenido">
+                <h2 class="seccion__titulo nosotros__titulo">Nace de un problema real</h2>
+                <p class="nosotros__texto">
+                    Privelux empezó como un emprendimiento de accesorios para hombre que vende por
+                    TikTok, Instagram y WhatsApp. Cuando los videos tuvieron buen alcance, los chats se
+                    multiplicaron y mantener el orden se volvió imposible: pedidos olvidados, pagos sin
+                    control y clientes frecuentes sin atención.
+                </p>
+                <p class="nosotros__texto">
+                    Por eso creamos una herramienta sencilla, en español y a un precio accesible,
+                    pensada para el pequeño negocio que vende por redes. Empezamos en Pereira, con la
+                    meta de llegar a todo el país.
+                </p>
+            </div>
         </section>
 
+        <!-- CONTACTO -->
+        <section id="contacto" class="seccion contacto">
+            <div class="contacto__info">
+                <h2 class="seccion__titulo contacto__titulo">Empieza gratis</h2>
+                <p class="contacto__texto">Déjanos tus datos y te ayudamos a conectar el WhatsApp de tu negocio.</p>
+            </div>
 
-        <section id="contacto">
-            <h2>Contáctanos</h2>
+            <form class="formulario" action="#contacto">
+                <label for="nombre" class="formulario__etiqueta">Nombre</label>
+                <input type="text" id="nombre" name="nombre" class="formulario__campo" placeholder="Tu nombre" required>
 
-            <p>
-                Si quieres conocer más sobre Privelux Business, déjanos tus datos.
-            </p>
+                <label for="negocio" class="formulario__etiqueta">Nombre del negocio</label>
+                <input type="text" id="negocio" name="negocio" class="formulario__campo" placeholder="Ej: Privelux Accesorios">
 
-            <form>
+                <label for="telefono" class="formulario__etiqueta">WhatsApp</label>
+                <input type="tel" id="telefono" name="telefono" class="formulario__campo" placeholder="300 000 0000" required>
 
-                <label for="nombre">Nombre:</label>
-                <input type="text" id="nombre">
-
-                <label for="telefono">Teléfono:</label>
-                <input type="tel" id="telefono">
-
-                <button type="submit">Enviar</button>
-
+                <button type="submit" class="boton boton--primario formulario__boton">Quiero probarlo</button>
             </form>
         </section>
 
     </main>
 
+    <footer class="footer">
+        <div class="footer__contenido">
+            <p class="footer__logo"><i class="bi bi-bag-check-fill"></i> Privelux</p>
 
-    <footer>
-        <div class="redes">
-            <a href="https://wa.me/573024242690" target="_blank" rel="noopener" aria-label="WhatsApp">
-                <i class="bi bi-whatsapp"></i>
-            </a>
-            <a href="https://www.instagram.com/priveluux/" target="_blank" rel="noopener" aria-label="Instagram">
-                <i class="bi bi-instagram"></i>
-            </a>
-            <a href="https://facebook.com/" target="_blank" rel="noopener" aria-label="Facebook">
-                <i class="bi bi-facebook"></i>
-            </a>
-            <a href="mailto:contacto@privelux.com" aria-label="Correo">
-                <i class="bi bi-envelope"></i>
-            </a>
+            <div class="redes">
+                <a href="https://wa.me/573024242690" target="_blank" rel="noopener" aria-label="WhatsApp" class="redes__enlace">
+                    <i class="bi bi-whatsapp"></i>
+                </a>
+                <a href="https://www.instagram.com/priveluux/" target="_blank" rel="noopener" aria-label="Instagram" class="redes__enlace">
+                    <i class="bi bi-instagram"></i>
+                </a>
+                <a href="https://facebook.com/" target="_blank" rel="noopener" aria-label="Facebook" class="redes__enlace">
+                    <i class="bi bi-facebook"></i>
+                </a>
+                <a href="mailto:contacto@privelux.com" aria-label="Correo" class="redes__enlace">
+                    <i class="bi bi-envelope"></i>
+                </a>
+            </div>
+
+            <p class="footer__texto">© 2026 Privelux · Proyecto final de Técnicas de Modelado de Software · UTP</p>
         </div>
-
-        <p>Privelux Business - 2026</p>
     </footer>
 
 </body>
