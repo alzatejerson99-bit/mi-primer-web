@@ -368,6 +368,118 @@ h3 {
     color: var(--color-gris);
 }
 
+/* ---------- MEMBRESÍAS ---------- */
+.membresias {
+    background-color: var(--color-gris-claro);
+    max-width: none;
+}
+
+.membresias__lista {
+    max-width: 1150px;
+    margin: 0 auto;
+    display: grid;
+    gap: 22px;
+}
+
+.membresias__nota {
+    margin: 28px 0 0;
+    text-align: center;
+    color: var(--color-gris);
+}
+
+.plan {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--color-blanco);
+    border: 1px solid var(--color-borde);
+    border-radius: var(--radio);
+    padding: 30px 26px;
+    box-shadow: var(--sombra);
+}
+
+.plan--destacado {
+    border: 2px solid var(--color-verde);
+    background: linear-gradient(180deg, #f0fdf4, var(--color-blanco) 40%);
+}
+
+.plan__insignia {
+    position: absolute;
+    top: -14px;
+    left: 50%;
+    transform: translateX(-50%);
+    margin: 0;
+    padding: 4px 14px;
+    border-radius: 999px;
+    background-color: var(--color-verde);
+    color: var(--color-negro);
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.plan__nombre {
+    font-size: 22px;
+    margin-bottom: 6px;
+}
+
+.plan__descripcion {
+    margin: 0 0 18px;
+    color: var(--color-gris);
+}
+
+.plan__precio {
+    margin: 0 0 20px;
+    font-size: 38px;
+    font-weight: 800;
+}
+
+.plan__periodo {
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--color-gris);
+}
+
+.plan__beneficios {
+    list-style: none;
+    margin: 0 0 26px;
+    padding: 0;
+    flex: 1;
+}
+
+.plan__beneficio {
+    display: flex;
+    gap: 10px;
+    padding: 7px 0;
+}
+
+.plan__beneficio i {
+    color: var(--color-verde-oscuro);
+}
+
+.plan__beneficio--no {
+    color: #9ca3af;
+    text-decoration: line-through;
+}
+
+.plan__beneficio--no i {
+    color: #9ca3af;
+}
+
+.plan__boton {
+    width: 100%;
+}
+
+.boton--contorno {
+    border-color: var(--color-negro);
+    color: var(--color-negro);
+}
+
+.boton--contorno:hover {
+    background-color: var(--color-negro);
+    color: var(--color-blanco);
+}
+
 /* ---------- NOSOTROS ---------- */
 .nosotros {
     padding-top: 0;
@@ -553,6 +665,15 @@ h3 {
 
     .funciones__lista {
         grid-template-columns: repeat(3, 1fr);
+    }
+
+    .membresias__lista {
+        grid-template-columns: repeat(3, 1fr);
+        align-items: stretch;
+    }
+
+    .plan--destacado {
+        transform: scale(1.04);
     }
 
     .nosotros__contenido {
