@@ -34,7 +34,7 @@
                     <li class="nav__item"><a href="#como-funciona" class="nav__enlace">Cómo funciona</a></li>
                     <li class="nav__item"><a href="#funciones" class="nav__enlace">Funciones</a></li>
                     <li class="nav__item"><a href="#membresias" class="nav__enlace">Membresías</a></li>
-                    <li class="nav__item"><a href="#nosotros" class="nav__enlace">Nosotros</a></li>
+                    <li class="nav__item"><a href="#preguntas" class="nav__enlace">Preguntas</a></li>
                     <li class="nav__item"><a href="#contacto" class="nav__enlace">Contacto</a></li>
                 </ul>
             </nav>
@@ -231,6 +231,35 @@
             </div>
         </section>
 
+        <!-- PREGUNTAS FRECUENTES -->
+        <section id="preguntas" class="seccion preguntas">
+            <h2 class="seccion__titulo">Preguntas frecuentes</h2>
+            <p class="seccion__subtitulo">Lo que más nos preguntan los emprendedores.</p>
+
+            <div class="preguntas__lista">
+                <details class="pregunta">
+                    <summary class="pregunta__titulo">¿Tengo que dejar de usar WhatsApp?</summary>
+                    <p class="pregunta__respuesta">No. Sigues atendiendo a tus clientes por WhatsApp como siempre. Privelux solo organiza la información y te lleva al chat correcto cuando lo necesitas.</p>
+                </details>
+                <details class="pregunta">
+                    <summary class="pregunta__titulo">¿La app guarda pedidos sin que yo lo sepa?</summary>
+                    <p class="pregunta__respuesta">Nunca. La app te sugiere los pedidos, pagos y envíos que detecta, pero nada se guarda hasta que tú lo confirmas con un toque.</p>
+                </details>
+                <details class="pregunta">
+                    <summary class="pregunta__titulo">¿Mis clientes tienen que instalar algo?</summary>
+                    <p class="pregunta__respuesta">No. Tus clientes no usan la aplicación: solo te escriben por WhatsApp como lo hacen hoy.</p>
+                </details>
+                <details class="pregunta">
+                    <summary class="pregunta__titulo">¿Qué pasa con los datos de mis clientes?</summary>
+                    <p class="pregunta__respuesta">Solo tú puedes verlos. Los datos se tratan según la Ley 1581 de 2012 de protección de datos personales en Colombia.</p>
+                </details>
+                <details class="pregunta">
+                    <summary class="pregunta__titulo">¿Puedo cambiar de plan después?</summary>
+                    <p class="pregunta__respuesta">Sí. Puedes empezar gratis y pasar al plan Emprendedor o Negocio cuando tu negocio crezca, o cancelar cuando quieras.</p>
+                </details>
+            </div>
+        </section>
+
         <!-- CONTACTO -->
         <section id="contacto" class="seccion contacto">
             <div class="contacto__info">
@@ -238,15 +267,15 @@
                 <p class="contacto__texto">Déjanos tus datos y te ayudamos a conectar el WhatsApp de tu negocio.</p>
             </div>
 
-            <form class="formulario" action="#contacto">
+            <form class="formulario" action="#registro-exitoso">
                 <label for="nombre" class="formulario__etiqueta">Nombre</label>
-                <input type="text" id="nombre" name="nombre" class="formulario__campo" placeholder="Tu nombre" required>
+                <input type="text" id="nombre" class="formulario__campo" placeholder="Tu nombre" required>
 
                 <label for="negocio" class="formulario__etiqueta">Nombre del negocio</label>
-                <input type="text" id="negocio" name="negocio" class="formulario__campo" placeholder="Ej: Privelux Accesorios">
+                <input type="text" id="negocio" class="formulario__campo" placeholder="Ej: Privelux Accesorios">
 
                 <label for="telefono" class="formulario__etiqueta">WhatsApp</label>
-                <input type="tel" id="telefono" name="telefono" class="formulario__campo" placeholder="300 000 0000" required>
+                <input type="tel" id="telefono" class="formulario__campo" placeholder="300 000 0000" required>
 
                 <button type="submit" class="boton boton--primario formulario__boton">Quiero probarlo</button>
             </form>
@@ -333,6 +362,16 @@
                 <h2 id="titulo-pago-exitoso" class="pago__titulo">¡Pago simulado con éxito!</h2>
                 <p class="pago__texto">Tu membresía quedó activa. Ahora conecta el WhatsApp de tu negocio y empieza a organizar a tus clientes.</p>
                 <p class="pago__aviso"><i class="bi bi-info-circle"></i> Esto es una demostración del proyecto: no se cobró nada.</p>
+                <a href="#inicio" class="boton boton--primario pago__boton">Volver al inicio</a>
+            </div>
+        </div>
+
+        <div id="registro-exitoso" class="pago">
+            <div class="pago__ventana pago__ventana--exito" role="dialog" aria-labelledby="titulo-registro-exitoso">
+                <i class="bi bi-envelope-check-fill pago__icono-exito"></i>
+                <h2 id="titulo-registro-exitoso" class="pago__titulo">¡Gracias por tu interés!</h2>
+                <p class="pago__texto">Te escribiremos por WhatsApp para ayudarte a conectar tu negocio con Privelux.</p>
+                <p class="pago__aviso"><i class="bi bi-info-circle"></i> Esto es una demostración del proyecto: no se envió ningún dato.</p>
                 <a href="#inicio" class="boton boton--primario pago__boton">Volver al inicio</a>
             </div>
         </div>

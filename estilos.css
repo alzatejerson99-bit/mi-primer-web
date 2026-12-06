@@ -664,6 +664,59 @@ h3 {
     color: #374151;
 }
 
+/* ---------- PREGUNTAS FRECUENTES ---------- */
+.preguntas__lista {
+    max-width: 760px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.pregunta {
+    border: 1px solid var(--color-borde);
+    border-radius: 14px;
+    padding: 0 20px;
+    transition: border-color 0.3s;
+}
+
+.pregunta[open] {
+    border-color: var(--color-verde);
+}
+
+.pregunta__titulo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 18px 0;
+    font-weight: 600;
+    cursor: pointer;
+    list-style: none;
+}
+
+/* Quita el triángulo por defecto y pone un + que gira al abrir */
+.pregunta__titulo::-webkit-details-marker {
+    display: none;
+}
+
+.pregunta__titulo::after {
+    content: "+";
+    flex-shrink: 0;
+    color: var(--color-verde-oscuro);
+    font-size: 24px;
+    transition: transform 0.3s;
+}
+
+.pregunta[open] .pregunta__titulo::after {
+    transform: rotate(45deg);
+}
+
+.pregunta__respuesta {
+    margin: 0 0 18px;
+    color: var(--color-gris);
+}
+
 /* ---------- CONTACTO ---------- */
 .contacto {
     display: grid;
