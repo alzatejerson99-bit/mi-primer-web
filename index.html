@@ -252,6 +252,91 @@
             </form>
         </section>
 
+        <!-- PAGO SIMULADO: cada ventana se muestra con el selector :target de CSS -->
+        <div id="pago-emprendedor" class="pago">
+            <div class="pago__ventana" role="dialog" aria-labelledby="titulo-pago-emprendedor">
+                <a href="#membresias" class="pago__cerrar" aria-label="Cerrar"><i class="bi bi-x-lg"></i></a>
+                <p class="pago__aviso"><i class="bi bi-info-circle"></i> Simulación: no se realiza ningún cobro real.</p>
+                <h2 id="titulo-pago-emprendedor" class="pago__titulo">Completa tu suscripción</h2>
+
+                <dl class="pago__resumen">
+                    <div class="pago__fila"><dt>Plan</dt><dd>Emprendedor</dd></div>
+                    <div class="pago__fila"><dt>Periodo</dt><dd>Mensual</dd></div>
+                    <div class="pago__fila pago__fila--total"><dt>Total a pagar</dt><dd>$29.900</dd></div>
+                </dl>
+
+                <form class="pago__formulario" action="#pago-exitoso">
+                    <label for="correo-emprendedor" class="formulario__etiqueta">Correo electrónico</label>
+                    <input type="email" id="correo-emprendedor" class="formulario__campo" placeholder="tucorreo@ejemplo.com" required>
+
+                    <fieldset class="metodos">
+                        <legend class="metodos__titulo">Método de pago</legend>
+                        <label class="metodo">
+                            <input type="radio" name="metodo" class="metodo__opcion" value="nequi" required>
+                            <i class="bi bi-phone metodo__icono"></i> Nequi
+                        </label>
+                        <label class="metodo">
+                            <input type="radio" name="metodo" class="metodo__opcion" value="pse">
+                            <i class="bi bi-bank metodo__icono"></i> PSE
+                        </label>
+                        <label class="metodo">
+                            <input type="radio" name="metodo" class="metodo__opcion" value="tarjeta">
+                            <i class="bi bi-credit-card metodo__icono"></i> Tarjeta
+                        </label>
+                    </fieldset>
+
+                    <button type="submit" class="boton boton--primario pago__boton">Pagar $29.900</button>
+                </form>
+            </div>
+        </div>
+
+        <div id="pago-negocio" class="pago">
+            <div class="pago__ventana" role="dialog" aria-labelledby="titulo-pago-negocio">
+                <a href="#membresias" class="pago__cerrar" aria-label="Cerrar"><i class="bi bi-x-lg"></i></a>
+                <p class="pago__aviso"><i class="bi bi-info-circle"></i> Simulación: no se realiza ningún cobro real.</p>
+                <h2 id="titulo-pago-negocio" class="pago__titulo">Completa tu suscripción</h2>
+
+                <dl class="pago__resumen">
+                    <div class="pago__fila"><dt>Plan</dt><dd>Negocio</dd></div>
+                    <div class="pago__fila"><dt>Periodo</dt><dd>Mensual</dd></div>
+                    <div class="pago__fila pago__fila--total"><dt>Total a pagar</dt><dd>$59.900</dd></div>
+                </dl>
+
+                <form class="pago__formulario" action="#pago-exitoso">
+                    <label for="correo-negocio" class="formulario__etiqueta">Correo electrónico</label>
+                    <input type="email" id="correo-negocio" class="formulario__campo" placeholder="tucorreo@ejemplo.com" required>
+
+                    <fieldset class="metodos">
+                        <legend class="metodos__titulo">Método de pago</legend>
+                        <label class="metodo">
+                            <input type="radio" name="metodo" class="metodo__opcion" value="nequi" required>
+                            <i class="bi bi-phone metodo__icono"></i> Nequi
+                        </label>
+                        <label class="metodo">
+                            <input type="radio" name="metodo" class="metodo__opcion" value="pse">
+                            <i class="bi bi-bank metodo__icono"></i> PSE
+                        </label>
+                        <label class="metodo">
+                            <input type="radio" name="metodo" class="metodo__opcion" value="tarjeta">
+                            <i class="bi bi-credit-card metodo__icono"></i> Tarjeta
+                        </label>
+                    </fieldset>
+
+                    <button type="submit" class="boton boton--primario pago__boton">Pagar $59.900</button>
+                </form>
+            </div>
+        </div>
+
+        <div id="pago-exitoso" class="pago">
+            <div class="pago__ventana pago__ventana--exito" role="dialog" aria-labelledby="titulo-pago-exitoso">
+                <i class="bi bi-check-circle-fill pago__icono-exito"></i>
+                <h2 id="titulo-pago-exitoso" class="pago__titulo">¡Pago simulado con éxito!</h2>
+                <p class="pago__texto">Tu membresía quedó activa. Ahora conecta el WhatsApp de tu negocio y empieza a organizar a tus clientes.</p>
+                <p class="pago__aviso"><i class="bi bi-info-circle"></i> Esto es una demostración del proyecto: no se cobró nada.</p>
+                <a href="#inicio" class="boton boton--primario pago__boton">Volver al inicio</a>
+            </div>
+        </div>
+
     </main>
 
     <footer class="footer">

@@ -480,6 +480,171 @@ h3 {
     color: var(--color-blanco);
 }
 
+/* ---------- PAGO SIMULADO ---------- */
+/* La ventana está oculta y solo aparece cuando su id está en la URL (#pago-...) */
+.pago {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 50;
+    padding: 20px;
+    overflow-y: auto;
+    background-color: rgba(15, 17, 21, 0.7);
+}
+
+.pago:target {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pago__ventana {
+    position: relative;
+    width: 100%;
+    max-width: 460px;
+    margin: auto;
+    background-color: var(--color-blanco);
+    border-radius: 20px;
+    padding: 52px 24px 30px;
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.3);
+}
+
+.pago__ventana--exito {
+    text-align: center;
+}
+
+.pago__cerrar {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    color: var(--color-gris);
+    font-size: 20px;
+    text-decoration: none;
+}
+
+.pago__cerrar:hover {
+    color: var(--color-negro);
+}
+
+.pago__aviso {
+    margin: 0 0 14px;
+    padding: 8px 12px;
+    border-radius: 10px;
+    background-color: #fef9c3;
+    color: #854d0e;
+    font-size: 13px;
+}
+
+.pago__titulo {
+    font-size: 24px;
+    margin-bottom: 16px;
+}
+
+.pago__texto {
+    color: var(--color-gris);
+}
+
+.pago__resumen {
+    margin: 0 0 20px;
+    padding: 14px 16px;
+    border-radius: 12px;
+    background-color: var(--color-gris-claro);
+}
+
+.pago__fila {
+    display: flex;
+    justify-content: space-between;
+    padding: 6px 0;
+}
+
+.pago__fila dt {
+    color: var(--color-gris);
+}
+
+.pago__fila dd {
+    margin: 0;
+    font-weight: 600;
+}
+
+.pago__fila--total {
+    margin-top: 6px;
+    padding-top: 12px;
+    border-top: 1px solid var(--color-borde);
+}
+
+.pago__fila--total dd {
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.pago__formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.pago__boton {
+    width: 100%;
+    margin-top: 8px;
+}
+
+.pago__icono-exito {
+    display: block;
+    margin-bottom: 12px;
+    color: var(--color-verde);
+    font-size: 56px;
+}
+
+.metodos {
+    margin: 4px 0 8px;
+    padding: 0;
+    border: none;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.metodos__titulo {
+    margin-bottom: 8px;
+    padding: 0;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.metodo {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    padding: 12px 6px;
+    border: 2px solid var(--color-borde);
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: border-color 0.3s, background-color 0.3s;
+}
+
+.metodo:hover {
+    border-color: var(--color-verde);
+}
+
+/* El círculo del radio se oculta; la tarjeta completa muestra la selección */
+.metodo__opcion {
+    position: absolute;
+    opacity: 0;
+}
+
+.metodo__icono {
+    font-size: 22px;
+}
+
+.metodo:has(.metodo__opcion:checked) {
+    border-color: var(--color-verde);
+    background-color: var(--color-verde-suave);
+}
+
 /* ---------- NOSOTROS ---------- */
 .nosotros {
     padding-top: 0;
